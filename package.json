@@ -1,0 +1,23 @@
+{
+  "name": "@openrollclient/rng",
+  "version": "0.1.0",
+  "description": "Deterministic named random streams, replay snapshots, and value noise.",
+  "files": [
+    "dist",
+    "fixtures/sequence-v1.json"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./fixtures/sequence-v1.json": "./fixtures/sequence-v1.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": "github:OpenRollClient/rng"
+}
