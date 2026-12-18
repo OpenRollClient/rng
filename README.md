@@ -1,8 +1,8 @@
 # @openrollclient/rng
 
-`npm install @openrollclient/rng`
+`bun add @openrollclient/rng`
 
-Deterministic named streams and continuous value noise for replays, procedural generation, and repeatable tests. The package has no runtime dependencies and works in Node.js, Bun, and browsers with ESM.
+Deterministic named streams and continuous value noise for replays, procedural generation, and repeatable tests. The package has no runtime dependencies and works in Bun and browsers with ESM.
 
 ```ts
 import { RngNoise, rngStream } from '@openrollclient/rng'
@@ -27,4 +27,4 @@ Snapshots contain the name, four state words, and the draw count. They can be se
 
 ## Release archive
 
-[Download the built npm archive](https://github.com/OpenRollClient/rng/releases/tag/v0.1.0). Install the downloaded file with `npm install ./openrollclient-rng-0.1.0.tgz`.
+[Download the built package archive](https://github.com/OpenRollClient/rng/releases/tag/v0.1.0). Install the downloaded file with `bun add ./openrollclient-rng-0.1.0.tgz`.
